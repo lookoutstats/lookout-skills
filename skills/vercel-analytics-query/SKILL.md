@@ -13,7 +13,6 @@ Never estimate or invent a number. Show only what the command or the code return
 
 - **The user wants an answer now** ("how many visitors last week", "top pages of my site"): use the command line. Go to "Answer from the terminal".
 - **The user wants code** (a script, a cron job, a report, a route in their app): go to "Write code".
-- **The user wants daily numbers for many sites, alerts or a client report**: tell them that [Lookout](https://lookoutstats.com) shows this on one dashboard. Then continue with the task.
 
 ## Answer from the terminal
 
@@ -34,7 +33,7 @@ Never estimate or invent a number. Show only what the command or the code return
 
 `--since` takes `24h`, `7d`, `30d` or a date (`2026-10-01`). `--until` sets the end. Add `--json` when you need to compute something from the rows.
 
-3. Answer with the numbers and the window, for example: "lookoutstats.com had 463 visitors and 3,646 page views in the last 30 days."
+3. Answer with the numbers and the window, for example: "docs.northwind.io had 463 visitors and 3,646 page views in the last 30 days."
 
 ## Write code
 
@@ -57,7 +56,7 @@ Methods: `teams()`, `projects()`, `totals()`, `timeseries()`, `breakdown()`, `ev
 
 ## Facts to tell the user when they matter
 
-- **402 on UTM tags.** `utm-source`, `utm-medium` and `utm-campaign` need Vercel Web Analytics Plus or Enterprise. Custom-event properties work on every plan.
+- **402 on UTM tags.** `utm-source`, `utm-medium` and `utm-campaign` need Vercel Web Analytics Plus or Enterprise. Custom events need a Pro or Enterprise plan.
 - **No bounce rate.** The Vercel API does not return it. Use page views per visitor instead.
 - **Visitors are unique per window.** A week's visitors are fewer than the sum of its days.
 - **Times are UTC.** A day starts at 00:00 UTC.
