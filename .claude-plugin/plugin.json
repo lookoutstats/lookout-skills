@@ -1,7 +1,7 @@
 {
   "name": "lookoutstats",
   "displayName": "Lookout — Vercel Analytics skills",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "Skills for Lookout (Vercel Web Analytics for all your projects): fix the top items of a board's Fix list in your code, find the cause of a traffic change, check a deploy for regressions, and write a weekly report. Includes the Lookout MCP server.",
   "author": {
     "name": "lookoutstats.com",
@@ -26,7 +26,7 @@
   "userConfig": {
     "api_key": {
       "title": "Lookout API key",
-      "description": "Your Lookout API key (lk_live_…). Create it in Lookout, Settings › API & MCP.",
+      "description": "Your Lookout API key (lk_live_…). Create it in Lookout, under Apps & API.",
       "type": "string",
       "sensitive": true,
       "required": true
