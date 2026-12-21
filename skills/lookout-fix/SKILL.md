@@ -9,12 +9,7 @@ Lookout ranks what to fix on each board by the number of visitors affected. This
 
 ## Requirements
 
-This skill uses the Lookout MCP server (tools `list_boards`, `list_fixes`, `get_site`, `get_speed`, `get_flow`, `get_campaigns`). The `lookoutstats` plugin installs the server. If the tools are not available, stop and tell the user:
-
-1. Create an API key in Lookout, under Apps & API.
-2. Install the plugin (`/plugin install lookoutstats@lookout`) and enter the key when Claude Code asks. Or add the server with `claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`.
-
-Never write the API key into a file in the repository.
+This skill uses the Lookout MCP server (tools `list_boards`, `list_fixes`, `get_site`, `get_speed`, `get_flow`, `get_campaigns`). If the tools are not available, stop. Tell the user to check that the `lookoutstats` plugin (or the Lookout MCP server) is on and has a Lookout API key. The key is in Lookout, under Apps & API. Never write the API key into a file.
 
 ## Steps
 

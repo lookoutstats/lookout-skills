@@ -9,7 +9,7 @@ This skill reads the user's Lookout boards and writes a short report: what chang
 
 ## Requirements
 
-This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `list_fixes`, `list_alerts`, and `export_board` only on request). If the tools are not available, tell the user to create an API key in Lookout, under Apps & API. Then tell them to install the `lookoutstats` plugin or add the server (`claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`).
+This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `list_fixes`, `list_alerts`, and `export_board` only on request). If the tools are not available, stop. Tell the user to check that the `lookoutstats` plugin (or the Lookout MCP server) is on and has a Lookout API key. The key is in Lookout, under Apps & API. Never write the API key into a file.
 
 ## Inputs
 
