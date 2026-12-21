@@ -28,7 +28,7 @@ The [Lookout MCP server](https://github.com/lookoutstats/lookout-mcp) gives an a
 
 ## Install in Claude Code
 
-1. In Lookout, open **Settings › API & MCP** and create an API key (`lk_live_…`).
+1. In Lookout, open **Apps & API** in the top bar and create an API key (`lk_live_…`).
 2. In Claude Code, add the marketplace and install the plugin:
 
    ```text

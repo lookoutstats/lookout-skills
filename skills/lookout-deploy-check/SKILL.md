@@ -9,7 +9,7 @@ A deploy can make pages slower or lose visitors, and nobody sees it until much l
 
 ## Requirements
 
-This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `get_speed`). If the tools are not available, tell the user to create an API key in Lookout, Settings › API & MCP. Then tell them to add the server (`claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`, or the `lookoutstats` plugin). Never write the API key into a file.
+This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `get_speed`). If the tools are not available, tell the user to create an API key in Lookout, under Apps & API. Then tell them to add the server (`claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`, or the `lookoutstats` plugin). Never write the API key into a file.
 
 ## Steps
 

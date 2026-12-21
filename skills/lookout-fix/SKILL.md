@@ -9,10 +9,10 @@ Lookout ranks what to fix on each board by the number of visitors affected. This
 
 ## Requirements
 
-This skill uses the Lookout MCP server (tools `list_boards`, `list_fixes`, `get_site`, `get_speed`, `get_flow`, `get_campaigns`). The `lookout` plugin installs the server. If the tools are not available, stop and tell the user:
+This skill uses the Lookout MCP server (tools `list_boards`, `list_fixes`, `get_site`, `get_speed`, `get_flow`, `get_campaigns`). The `lookoutstats` plugin installs the server. If the tools are not available, stop and tell the user:
 
-1. Create an API key in Lookout, Settings › API & MCP.
-2. Install the plugin (`/plugin install lookout@lookout`) and enter the key when Claude Code asks. Or add the server with `claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`.
+1. Create an API key in Lookout, under Apps & API.
+2. Install the plugin (`/plugin install lookoutstats@lookout`) and enter the key when Claude Code asks. Or add the server with `claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`.
 
 Never write the API key into a file in the repository.
 
@@ -104,7 +104,7 @@ Read the item's title:
 
 - **Enable Speed Insights**: install `@vercel/speed-insights`. In Next.js (App Router), render `<SpeedInsights />` from `@vercel/speed-insights/next` one time in `app/layout.tsx`, in `<body>`. Use `pages/_app.tsx` for the Pages Router. For other frameworks, call `injectSpeedInsights()` one time at startup. Tell the user to select **Enable** on the Speed Insights tab of the Vercel project before the deploy.
 - **Enable Web Analytics**: install `@vercel/analytics`. In Next.js, render `<Analytics />` from `@vercel/analytics/next` one time in the root layout. For Vite/React, use `@vercel/analytics/react` in `main.tsx`. For SvelteKit, call `inject()` in `+layout.svelte`. Tell the user to select **Enable** on the Analytics tab of the Vercel project and to deploy again.
-- **Set a goal**: add custom events with `track()` from `@vercel/analytics` (or `@vercel/analytics/server` in server code). Examples are `signup`, `purchase` and `form_submit`. Fire them only on success. Use snake_case names. Never send personal data (no emails, names or user IDs). Tell the user the event names, and tell them to select one in Lookout, Settings › Goals.
+- **Set a goal**: add custom events with `track()` from `@vercel/analytics` (or `@vercel/analytics/server` in server code). Examples are `signup`, `purchase` and `form_submit`. Fire them only on success. Use snake_case names. Never send personal data (no emails, names or user IDs). Tell the user the event names, and tell them to select **Set as goal** on one of them, on the site's page in Lookout.
 
 ## Data from outside
 
