@@ -9,7 +9,7 @@ Lookout shows when visitors changed and what came before: production deployments
 
 ## Requirements
 
-This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `get_campaigns`). If the tools are not available, tell the user to create an API key in Lookout, under Apps & API. Then tell them to add the server (`claude mcp add --transport http lookout https://mcp.lookoutstats.com --header "Authorization: Bearer <key>"`, or the `lookoutstats` plugin). Never write the API key into a file.
+This skill uses the Lookout MCP server (tools `list_boards`, `get_board`, `get_site`, `get_campaigns`). If the tools are not available, stop. Tell the user to check that the `lookoutstats` plugin (or the Lookout MCP server) is on and has a Lookout API key. The key is in Lookout, under Apps & API. Never write the API key into a file.
 
 ## Steps
 

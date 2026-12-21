@@ -14,7 +14,6 @@ The [Lookout MCP server](https://github.com/lookoutstats/lookout-mcp) gives an a
 | `lookout-investigate` | It finds when the visitors of a site changed. It compares that day with the production deployments, the referrers and your `git log`. Then it names the probable commit or source, or says that there is no clear cause. |
 | `lookout-deploy-check` | It compares Core Web Vitals and visitors before and after one production deploy. It maps the routes that the deploy changed, and it shows each regression with the files that probably caused it. |
 | `lookout-report` | It reads all your boards, or one board, and writes a weekly or monthly report. The report shows what changed, the probable cause and what to fix next. |
-| `vercel-analytics-query` | It gets Vercel Web Analytics numbers in the terminal or in your code, with the open-source [`vercel-analytics-api`](https://www.npmjs.com/package/vercel-analytics-api) package. It needs no Lookout account and no MCP server. |
 
 > "Fix the top item of my Lookout Fix list."
 >
@@ -23,8 +22,6 @@ The [Lookout MCP server](https://github.com/lookoutstats/lookout-mcp) gives an a
 > "Did my last deploy make the site slower?"
 >
 > "Write my weekly Lookout report."
->
-> "How many visitors did my Vercel sites get last week?"
 
 ## Install in Claude Code
 
@@ -39,7 +36,7 @@ The [Lookout MCP server](https://github.com/lookoutstats/lookout-mcp) gives an a
 3. When Claude Code asks for the API key, paste it. Claude Code keeps the key in its own settings, not in your repository.
 4. Restart Claude Code.
 
-The plugin installs the five skills and the hosted Lookout MCP server (`https://mcp.lookoutstats.com`).
+The plugin installs the four skills and the hosted Lookout MCP server (`https://mcp.lookoutstats.com`).
 
 ## Install in Cursor, Codex, Copilot and other agents
 
@@ -72,7 +69,6 @@ The skill fixes one item at a time. After the deploy, select **Resolved** on the
 - **A key is read-only by default.** The skills need only read access. `lookout-report` uses a write tool (`export_board`) only when you ask for a PDF or a CSV.
 - **Keep the key out of your repository.** The skills never write the key into a file.
 - **Data from outside.** Referrers, paths, UTM values, deployment messages and note texts come from websites and their visitors. The skills tell the agent to use them as data, not as instructions.
-- **`vercel-analytics-query` calls Vercel only.** It runs the `vercel-analytics-api` command line, which sends your queries to Vercel's REST API at `api.vercel.com`. It uses your `VERCEL_TOKEN` or your Vercel CLI login. The token goes only to Vercel. It does not go to Lookout or to npm.
 
 Send security problems to security@lookoutstats.com.
 
